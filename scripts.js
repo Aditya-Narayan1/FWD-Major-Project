@@ -1,10 +1,10 @@
-// scripts.js — client-side only prototype
+
 (() => {
-  // small utility
+  
   const $ = sel => document.querySelector(sel);
   const $$ = sel => Array.from(document.querySelectorAll(sel));
 
-  // Demo initial dataset (if empty)
+  
   const SAMPLE = [
     {
       id: 'r1',
@@ -155,7 +155,7 @@
       if (!r.url) {
         ev.preventDefault();
         simulateDownload(r);
-      } // otherwise allow link to remote file
+      } 
     };
     renderFeedback(r);
     modal.setAttribute('aria-hidden', 'false');
